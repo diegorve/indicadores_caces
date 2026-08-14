@@ -1,1 +1,7 @@
-/output
+# Datos
+/data/proccessed/*
+
+# Arcivos temporales
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
